@@ -1,0 +1,12 @@
+{
+  "name": "snoozey-seo",
+  "description": "Claude Code skill for SEO and local SEO audits: site checks, rankings from the client's town, ranked plan, deck.",
+  "topics": [
+    "claude-code",
+    "agent-skills",
+    "seo",
+    "local-seo",
+    "google-business-profile",
+    "audit"
+  ]
+}
