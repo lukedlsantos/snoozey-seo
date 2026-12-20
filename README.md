@@ -2,6 +2,8 @@
 
 A Claude Code skill for SEO and local SEO. It checks whether a local business can be found, gets chosen and gets booked, then gives a dated fix plan with how to do each fix and how to check it worked.
 
+Free, from [snoozey](https://snoozeyai.com). More free skills: [snoozey-skills](https://github.com/lukedlsantos/snoozey-skills).
+
 ## Who it is for
 
 Web designers, agencies and freelancers who sell websites or local SEO and want a repeatable audit with proof, instead of a generic report.
